@@ -1,1 +1,1 @@
-# AN2DL-challenge
+# Star classification
